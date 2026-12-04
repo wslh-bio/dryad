@@ -1,12 +1,13 @@
 // Alignment_based subworkflow
 
-include { REMOVE_REFERENCE } from '../../modules/local/remove_reference'
+
+include { REMOVE_REFERENCE           } from '../../modules/local/remove_reference/remove_reference.nf'
 include { PARSNP                     } from '../../modules/local/parsnp'
 include { IQTREE                     } from '../../modules/local/iqtree'
 include { SNPDISTS                   } from '../../modules/local/snpdists'
-include { PARSE_PARSNP_ALIGNER_LOG   } from '../../modules/local/parse_parsnp_aligner_log'
-include { COMPARE_IO                 } from '../../modules/local/compare_io'
-include { RESULTS                    } from '../../modules/local/results'
+include { PARSE_PARSNP_ALIGNER_LOG   } from '../../modules/local/parse_parsnp/parse_parsnp_aligner_log.nf'
+include { COMPARE_IO                 } from '../../modules/local/compare_io/compare_io.nf'
+include { RESULTS                    } from '../../modules/local/results/results.nf'
 
 workflow ALIGNMENT_BASED {
 
@@ -30,7 +31,7 @@ workflow ALIGNMENT_BASED {
         fasta,
         partition
         )
-    ch_versions = ch_versions.mix(PARSNP.out.versions) 
+    ch_versions = ch_versions.mix(PARSNP.out.versions)
 
 //
 // Remove reference
@@ -42,7 +43,7 @@ workflow ALIGNMENT_BASED {
         .set{ ch_for_mblocks }
 
         ch_for_mblocks
-            .map( fasta -> 
+            .map( fasta ->
                 [fasta.countFasta()]
             )
             .flatten()
@@ -72,7 +73,7 @@ workflow ALIGNMENT_BASED {
             ch_for_count
         )
         ch_versions = ch_versions.mix(IQTREE.out.versions)
-    
+
         //
         // SNPDISTS
         //
@@ -97,7 +98,7 @@ workflow ALIGNMENT_BASED {
     if (add_reference) {
 
         PARSNP.out.mblocks
-            .map( fasta -> 
+            .map( fasta ->
                 [fasta.countFasta()]
             )
             .flatten()
