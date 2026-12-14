@@ -111,7 +111,7 @@ workflow DRYAD {
 
     // Pass/fail based on sequence (contig) count in fasta files
     ch_csv
-        .branch{ meta, file, count ->
+        .branch{ _meta, _file, count ->
             pass: count > params.seqcount_cutoff
             fail: count <= params.seqcount_cutoff
         }
@@ -124,7 +124,7 @@ workflow DRYAD {
         .set{ ch_filtered }
 
     ch_fasta.fail
-        .map { meta, file, _count ->
+        .map { meta, _file, _count ->
             meta.id
             }
         .set{ ch_failed }
