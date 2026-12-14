@@ -72,98 +72,26 @@
     },
     "Should run without failures": {
         "content": [
-            {
-                "0": [
-                    "parsnp.xmfa:md5,ba141bd89a6bfe214bb2375fd45d303a"
-                ],
-                "1": [
-                    "parsnp.ggr:md5,b89d40d2558fd92aa533c4ba2e12507f"
-                ],
-                "2": [
-                    "parsnp.snps.mblocks:md5,aadaf4d8610d280f76017e6c9ba9ea61"
-                ],
-                "3": [
-                    "parsnp.tree:md5,890f9a77cb411e24509216bb6921b81e"
-                ],
-                "4": [
-                    "parsnpAligner.log:md5,63be009846fa7efa3a665dc3cf59380a"
-                ],
-                "5": [
-                    [
-                        "England1.fna.ref:md5,37c7a421c1ba47ba08b8ff176f0897ff",
-                        [
-                            "all.mumi:md5,94b99180ec52ca82512ac01457baac45",
-                            "all_mumi.ini:md5,38d73352c7ed990e664af0b9b4b14448"
-                        ],
-                        [
-                            "harvest-mblocks.err:md5,271a2ccae2c36dfa4bccd3c7b7c0f232",
-                            "harvest-mblocks.out:md5,d41d8cd98f00b204e9800998ecf8427e",
-                            "parsnp-aligner.err:md5,9df582edddd2e8643b3d49cecda505bd",
-                            "parsnp-aligner.out:md5,4feaf47dec61dfc2c6635d5507cb4454",
-                            "parsnp-mumi.err:md5,f1ab7163aefd46578d61fed35da7748b",
-                            "parsnp-mumi.out:md5,6ff88446705284b5d4d7dd1364abae1d",
-                            "parsnpAligner.log:md5,63be009846fa7efa3a665dc3cf59380a",
-                            "raxml.err:md5,d41d8cd98f00b204e9800998ecf8427e",
-                            "raxml.out:md5,e7f4282d80c582a04fa5e9d83b49fd67"
-                        ],
-                        "parsnp.ggr:md5,b89d40d2558fd92aa533c4ba2e12507f",
-                        "parsnp.maf:md5,304ed146e91f714e0f24cffad4f34b60",
-                        "parsnp.snps.mblocks:md5,aadaf4d8610d280f76017e6c9ba9ea61",
-                        "parsnp.tree:md5,890f9a77cb411e24509216bb6921b81e",
-                        "parsnp.xmfa:md5,ba141bd89a6bfe214bb2375fd45d303a",
-                        "parsnpAligner.ini:md5,2bd386077e3cfb26f8bce46e574426f7"
-                    ]
-                ],
-                "6": [
-                    "versions.yml:md5,10e78d096c96252dc5779d622f4520c7"
-                ],
-                "all_output": [
-                    [
-                        "England1.fna.ref:md5,37c7a421c1ba47ba08b8ff176f0897ff",
-                        [
-                            "all.mumi:md5,94b99180ec52ca82512ac01457baac45",
-                            "all_mumi.ini:md5,38d73352c7ed990e664af0b9b4b14448"
-                        ],
-                        [
-                            "harvest-mblocks.err:md5,271a2ccae2c36dfa4bccd3c7b7c0f232",
-                            "harvest-mblocks.out:md5,d41d8cd98f00b204e9800998ecf8427e",
-                            "parsnp-aligner.err:md5,9df582edddd2e8643b3d49cecda505bd",
-                            "parsnp-aligner.out:md5,4feaf47dec61dfc2c6635d5507cb4454",
-                            "parsnp-mumi.err:md5,f1ab7163aefd46578d61fed35da7748b",
-                            "parsnp-mumi.out:md5,6ff88446705284b5d4d7dd1364abae1d",
-                            "parsnpAligner.log:md5,63be009846fa7efa3a665dc3cf59380a",
-                            "raxml.err:md5,d41d8cd98f00b204e9800998ecf8427e",
-                            "raxml.out:md5,e7f4282d80c582a04fa5e9d83b49fd67"
-                        ],
-                        "parsnp.ggr:md5,b89d40d2558fd92aa533c4ba2e12507f",
-                        "parsnp.maf:md5,304ed146e91f714e0f24cffad4f34b60",
-                        "parsnp.snps.mblocks:md5,aadaf4d8610d280f76017e6c9ba9ea61",
-                        "parsnp.tree:md5,890f9a77cb411e24509216bb6921b81e",
-                        "parsnp.xmfa:md5,ba141bd89a6bfe214bb2375fd45d303a",
-                        "parsnpAligner.ini:md5,2bd386077e3cfb26f8bce46e574426f7"
-                    ]
-                ],
-                "core_genome_alignment": [
-                    "parsnp.xmfa:md5,ba141bd89a6bfe214bb2375fd45d303a"
-                ],
-                "gingr_file": [
-                    "parsnp.ggr:md5,b89d40d2558fd92aa533c4ba2e12507f"
-                ],
-                "log": [
-                    "parsnpAligner.log:md5,63be009846fa7efa3a665dc3cf59380a"
-                ],
-                "mblocks": [
-                    "parsnp.snps.mblocks:md5,aadaf4d8610d280f76017e6c9ba9ea61"
-                ],
-                "tree": [
-                    "parsnp.tree:md5,890f9a77cb411e24509216bb6921b81e"
-                ],
-                "versions": [
-                    "versions.yml:md5,10e78d096c96252dc5779d622f4520c7"
-                ]
-            }
+            [
+                "parsnp.xmfa:md5,ba141bd89a6bfe214bb2375fd45d303a"
+            ],
+            [
+                "parsnp.ggr:md5,b89d40d2558fd92aa533c4ba2e12507f"
+            ],
+            [
+                "parsnp.snps.mblocks:md5,aadaf4d8610d280f76017e6c9ba9ea61"
+            ],
+            [
+                "parsnp.tree:md5,890f9a77cb411e24509216bb6921b81e"
+            ],
+            [
+                "parsnpAligner.log:md5,63be009846fa7efa3a665dc3cf59380a"
+            ],
+            [
+                "versions.yml:md5,10e78d096c96252dc5779d622f4520c7"
+            ]
         ],
-        "timestamp": "2026-12-08T09:38:23.986131369",
+        "timestamp": "2026-12-14T14:58:41.425076171",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "25.10.5"
