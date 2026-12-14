@@ -1,0 +1,48 @@
+{
+    "stub test for mashtree": {
+        "content": [
+            {
+                "0": [
+                    "mashtree.bootstrap.dnd:md5,d41d8cd98f00b204e9800998ecf8427e"
+                ],
+                "1": [
+                    "versions.yml:md5,5b552ec52d232173f2a3a431731c5a72"
+                ],
+                "tree": [
+                    "mashtree.bootstrap.dnd:md5,d41d8cd98f00b204e9800998ecf8427e"
+                ],
+                "versions": [
+                    "versions.yml:md5,5b552ec52d232173f2a3a431731c5a72"
+                ]
+            }
+        ],
+        "timestamp": "2026-12-08T09:38:04.752106281",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.5"
+        }
+    },
+    "Should run without failures": {
+        "content": [
+            {
+                "0": [
+                    "mashtree.bootstrap.dnd:md5,e2ba612ada643b0dc5ebd6d4dfb93c89"
+                ],
+                "1": [
+                    "versions.yml:md5,5b552ec52d232173f2a3a431731c5a72"
+                ],
+                "tree": [
+                    "mashtree.bootstrap.dnd:md5,e2ba612ada643b0dc5ebd6d4dfb93c89"
+                ],
+                "versions": [
+                    "versions.yml:md5,5b552ec52d232173f2a3a431731c5a72"
+                ]
+            }
+        ],
+        "timestamp": "2026-12-07T15:53:35.479161673",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.5"
+        }
+    }
+}

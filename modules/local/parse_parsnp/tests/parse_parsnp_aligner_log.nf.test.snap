@@ -1,0 +1,53 @@
+{
+    "stub test for parse_parsnp_aligner_log": {
+        "content": [
+            {
+                "0": [
+                    "aligner_log.tsv:md5,d41d8cd98f00b204e9800998ecf8427e"
+                ],
+                "aligner_log": [
+                    "aligner_log.tsv:md5,d41d8cd98f00b204e9800998ecf8427e"
+                ]
+            }
+        ],
+        "timestamp": "2026-12-07T16:23:00.734752099",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.5"
+        }
+    },
+    "Run with true input": {
+        "content": [
+            {
+                "0": [
+                    "aligner_log.tsv:md5,2fc28ae7f6808a7b35ae5fb63e62ef27"
+                ],
+                "aligner_log": [
+                    "aligner_log.tsv:md5,2fc28ae7f6808a7b35ae5fb63e62ef27"
+                ]
+            }
+        ],
+        "timestamp": "2026-12-07T16:12:30.126145356",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.5"
+        }
+    },
+    "Run with false input": {
+        "content": [
+            {
+                "0": [
+                    "aligner_log.tsv:md5,90849ba6482c2d14f79be77ae8c1cb02"
+                ],
+                "aligner_log": [
+                    "aligner_log.tsv:md5,90849ba6482c2d14f79be77ae8c1cb02"
+                ]
+            }
+        ],
+        "timestamp": "2026-12-07T16:12:35.345218157",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.5"
+        }
+    }
+}

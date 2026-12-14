@@ -1,0 +1,60 @@
+{
+    "Stub test for quast.nf": {
+        "content": [
+            {
+                "0": [
+                    "SPN_Sample_01.transposed.quast.report.tsv:md5,d41d8cd98f00b204e9800998ecf8427e"
+                ],
+                "1": [
+                    "SPN_Sample_01.quast.report.tsv:md5,d41d8cd98f00b204e9800998ecf8427e"
+                ],
+                "2": [
+                    "versions.yml:md5,51393275b26f4f0f3c7c107a0b9756f9"
+                ],
+                "result": [
+                    "SPN_Sample_01.quast.report.tsv:md5,d41d8cd98f00b204e9800998ecf8427e"
+                ],
+                "transposed_report": [
+                    "SPN_Sample_01.transposed.quast.report.tsv:md5,d41d8cd98f00b204e9800998ecf8427e"
+                ],
+                "versions": [
+                    "versions.yml:md5,51393275b26f4f0f3c7c107a0b9756f9"
+                ]
+            }
+        ],
+        "timestamp": "2026-12-04T15:07:02.11441353",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.5"
+        }
+    },
+    "Should run without failures": {
+        "content": [
+            {
+                "0": [
+                    "SPN_Sample_01.transposed.quast.report.tsv:md5,f2f5a938ef3bc126f352bf6257c9a654"
+                ],
+                "1": [
+                    "SPN_Sample_01.quast.report.tsv:md5,ade00b24085f75100f1f1836d30b2b7d"
+                ],
+                "2": [
+                    "versions.yml:md5,51393275b26f4f0f3c7c107a0b9756f9"
+                ],
+                "result": [
+                    "SPN_Sample_01.quast.report.tsv:md5,ade00b24085f75100f1f1836d30b2b7d"
+                ],
+                "transposed_report": [
+                    "SPN_Sample_01.transposed.quast.report.tsv:md5,f2f5a938ef3bc126f352bf6257c9a654"
+                ],
+                "versions": [
+                    "versions.yml:md5,51393275b26f4f0f3c7c107a0b9756f9"
+                ]
+            }
+        ],
+        "timestamp": "2026-12-04T15:06:57.214364559",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.5"
+        }
+    }
+}

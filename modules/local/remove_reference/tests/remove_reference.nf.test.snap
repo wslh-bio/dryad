@@ -1,0 +1,36 @@
+{
+    "Should run without failures": {
+        "content": [
+            {
+                "0": [
+                    "cleaned_parsnp.snps.mblocks:md5,3c40b3ff01153af80eac7a9545b17e1b"
+                ],
+                "mblocks": [
+                    "cleaned_parsnp.snps.mblocks:md5,3c40b3ff01153af80eac7a9545b17e1b"
+                ]
+            }
+        ],
+        "timestamp": "2026-12-08T09:38:54.041952548",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.5"
+        }
+    },
+    "stub test for remove_reference.nf": {
+        "content": [
+            {
+                "0": [
+                    "cleaned_parsnp.snps.mblocks:md5,d41d8cd98f00b204e9800998ecf8427e"
+                ],
+                "mblocks": [
+                    "cleaned_parsnp.snps.mblocks:md5,d41d8cd98f00b204e9800998ecf8427e"
+                ]
+            }
+        ],
+        "timestamp": "2026-12-08T09:38:58.728047585",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.5"
+        }
+    }
+}
