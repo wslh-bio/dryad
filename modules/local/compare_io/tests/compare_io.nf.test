@@ -1,0 +1,57 @@
+nextflow_process {
+
+    name "Test Process COMPARE_IO"
+    script "modules/local/compare_io/compare_io.nf"
+    process "COMPARE_IO"
+
+    tag "modules"
+    tag "module"
+
+    test("Should run without failures") {
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+            process {
+                def data_dir = "${baseDir}/modules/local/compare_io/tests/data"
+                """
+                input[0] = file("${baseDir}/samplesheets/test_full.csv")
+                input[1] = file("${data_dir}/parsnpAligner.log")
+                """
+            }
+        }
+
+        then {
+            assertAll (
+                { assert process.success               },
+                { assert snapshot(process.out).match() }
+            )
+        }
+    }
+
+    test("stub test for compare_io.nf") {
+
+        options "-stub"
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+            process {
+                def data_dir = "${baseDir}/modules/local/compare_io/tests/data"
+                """
+                input[0] = file("${baseDir}/samplesheets/test_full.csv")
+                input[1] = file("${data_dir}/parsnpAligner.log")
+                """
+            }
+        }
+
+        then {
+            assertAll (
+                { assert process.success               },
+                { assert snapshot(process.out).match() }
+            )
+        }
+    }
+}

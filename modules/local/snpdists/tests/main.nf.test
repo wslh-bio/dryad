@@ -1,0 +1,55 @@
+nextflow_process {
+
+    name "Test Process SNPDISTS"
+    script "modules/local/snpdists/main.nf"
+    process "SNPDISTS"
+
+    tag "modules"
+    tag "module"
+
+    test("Should run without failures") {
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+            process {
+                def data_dir = "${baseDir}/modules/local/snpdists/tests/data"
+                """
+                input[0] = file("${data_dir}/parsnp.snps.mblocks")
+                """
+            }
+        }
+
+        then {
+            assertAll(
+                { assert process.success               },
+                { assert snapshot(process.out).match() }
+            )
+        }
+    }
+
+    test("Stub test for snpdists") {
+
+        options "-stub"
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+            process {
+                def data_dir = "${baseDir}/modules/local/snpdists/tests/data"
+                """
+                input[0] = file("${data_dir}/parsnp.snps.mblocks")
+                """
+            }
+        }
+
+        then {
+            assertAll(
+                { assert process.success               },
+                { assert snapshot(process.out).match() }
+            )
+        }
+    }
+}

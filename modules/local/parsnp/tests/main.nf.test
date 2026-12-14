@@ -1,0 +1,81 @@
+nextflow_process {
+
+    name "Test Process PARSNP"
+    script "modules/local/parsnp/main.nf"
+    process "PARSNP"
+
+    tag "modules"
+    tag "module"
+
+    test("Should run without failures") {
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+            process {
+                def data_dir = "${baseDir}/test-dataset/short_dataset"
+                """
+                input[0] = [
+                    file("${data_dir}/genomes/Al-Hasa_1_2013.fna"),
+                    file("${data_dir}/genomes/Al-Hasa_12_2013.fna"),
+                    file("${data_dir}/genomes/Al-Hasa_15_2013.fna"),
+                    file("${data_dir}/genomes/Al-Hasa_16_2013.fna"),
+                    file("${data_dir}/genomes/Al-Hasa_17_2013.fna"),
+                    file("${data_dir}/genomes/Al-Hasa_18_2013.fna")
+                ]
+                input[1] = file("${data_dir}/reference/England1.fna")
+                input[2] = '--no-partition'
+                """
+            }
+        }
+
+        then {
+            assertAll(
+            { assert process.success               },
+            { assert snapshot(
+                process.out.core_genome_alignment,
+                process.out.gingr_file,
+                process.out.mblocks,
+                process.out.tree,
+                process.out.log,
+                process.out.versions
+                ).match() }
+            )
+        }
+    }
+
+    test("Stub test for parsnp.") {
+
+        options "-stub"
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+
+            process {
+                def data_dir = "${baseDir}/test-dataset/short_dataset"
+                """
+                input[0] = [
+                    file("${data_dir}/genomes/Al-Hasa_1_2013.fna"),
+                    file("${data_dir}/genomes/Al-Hasa_12_2013.fna"),
+                    file("${data_dir}/genomes/Al-Hasa_15_2013.fna"),
+                    file("${data_dir}/genomes/Al-Hasa_16_2013.fna"),
+                    file("${data_dir}/genomes/Al-Hasa_17_2013.fna"),
+                    file("${data_dir}/genomes/Al-Hasa_18_2013.fna")
+                ]
+                input[1] = file("${data_dir}/reference/England1.fna")
+                input[2] = '--no-partition'
+                """
+            }
+        }
+
+        then {
+            assertAll(
+                { assert process.success               },
+                { assert snapshot(process.out).match() }
+            )
+        }
+    }
+}

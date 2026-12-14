@@ -1,0 +1,55 @@
+nextflow_process {
+
+    name "Test Process REMOVE_REFERENCE"
+    script "modules/local/remove_reference/remove_reference.nf"
+    process "REMOVE_REFERENCE"
+
+    tag "modules"
+    tag "module"
+
+    test("Should run without failures") {
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+            process {
+                def data_dir = "${baseDir}/modules/local/remove_reference/tests/data"
+                """
+                input[0] = file("${data_dir}/parsnp.snps.mblocks")
+                """
+            }
+        }
+
+        then {
+            assertAll (
+                { assert process.success               },
+                { assert snapshot(process.out).match() }
+            )
+        }
+    }
+
+    test("stub test for remove_reference.nf") {
+
+        options "-stub"
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+            process {
+                def data_dir = "${baseDir}/modules/local/remove_reference/tests/data"
+                """
+                input[0] = file("${data_dir}/parsnp.snps.mblocks")
+                """
+            }
+        }
+
+        then {
+            assertAll(
+                { assert process.success               },
+                { assert snapshot(process.out).match() }
+            )
+        }
+    }
+}

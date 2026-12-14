@@ -1,0 +1,64 @@
+nextflow_process {
+
+    name "Test Process QUAST_SUMMARY"
+    script "modules/local/quast_summary/quast_summary.nf"
+    process "QUAST_SUMMARY"
+
+    tag "modules"
+    tag "module"
+    test("Should run without failures") {
+
+        when {
+            params {
+                outdir = "$outputDir"
+
+            }
+            process {
+                def data_dir = "${baseDir}/modules/local/quast_summary/tests/data/"
+                """
+                input[0] = [
+                file("${data_dir}" + 'Sample02.transposed.quast.report.tsv'),
+                file("${data_dir}" + 'Sample01.transposed.quast.report.tsv')
+                ]
+                """
+            }
+        }
+
+        then {
+            assertAll(
+                { assert process.success               },
+                { assert snapshot(process.out).match() },
+                { assert file(process.out.quast_tsv[0]).name.split("/")[-1] == 'quast_results.tsv' }
+            )
+        }
+    }
+
+    test("stub test for quast_summary.nf") {
+
+        options "-stub"
+
+        when {
+            params {
+                outdir = "$outputDir"
+
+            }
+            process {
+                def data_dir = "${baseDir}/modules/local/quast_summary/tests/data/"
+                """
+                input[0] = [
+                file("${data_dir}" + 'Sample02.transposed.quast.report.tsv'),
+                file("${data_dir}" + 'Sample01.transposed.quast.report.tsv')
+                ]
+                """
+            }
+        }
+
+        then {
+            assertAll(
+                { assert process.success               },
+                { assert snapshot(process.out).match() },
+                { assert file(process.out.quast_tsv[0]).name.split("/")[-1] == 'quast_results.tsv' }
+            )
+        }
+    }
+}

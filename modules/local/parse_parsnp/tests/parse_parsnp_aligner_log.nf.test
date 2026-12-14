@@ -1,0 +1,80 @@
+nextflow_process {
+
+    name "Test Process PARSE_PARSNP_ALIGNER_LOG"
+    script "modules/local/parse_parsnp/parse_parsnp_aligner_log.nf"
+    process "PARSE_PARSNP_ALIGNER_LOG"
+
+    tag "modules"
+    tag "module"
+
+    test("Run with true input") {
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+            process {
+                def data_dir = "${baseDir}/modules/local/parse_parsnp/tests/data"
+                """
+                input[0] = file("${data_dir}/parsnpAligner.log")
+                input[1] = true
+                """
+            }
+        }
+
+        then {
+            assertAll(
+                { assert process.success               },
+                { assert snapshot(process.out).match() }
+            )
+        }
+    }
+
+    test("Run with false input") {
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+            process {
+                def data_dir = "${baseDir}/modules/local/parse_parsnp/tests/data"
+                """
+                input[0] = file("${data_dir}/parsnpAligner.log")
+                input[1] = false
+                """
+            }
+        }
+
+        then {
+            assertAll(
+                { assert process.success               },
+                { assert snapshot(process.out).match() }
+            )
+        }
+    }
+
+    test("stub test for parse_parsnp_aligner_log") {
+
+        options "-stub"
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+            process {
+                def data_dir = "${baseDir}/modules/local/parse_parsnp/tests/data"
+                """
+                input[0] = file("${data_dir}/parsnpAligner.log")
+                input[1] = false
+                """
+            }
+        }
+
+        then {
+            assertAll(
+                { assert process.success               },
+                { assert snapshot(process.out).match() }
+            )
+        }
+    }
+}
