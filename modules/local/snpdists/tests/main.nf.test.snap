@@ -1,0 +1,48 @@
+{
+    "Should run without failures": {
+        "content": [
+            {
+                "0": [
+                    "snp_dists_matrix.tsv:md5,50c04245664d89035ea9cfc8e574ce87"
+                ],
+                "1": [
+                    "versions.yml:md5,62490c6d1f42c5d2eebeea9fcf78f619"
+                ],
+                "tsv": [
+                    "snp_dists_matrix.tsv:md5,50c04245664d89035ea9cfc8e574ce87"
+                ],
+                "versions": [
+                    "versions.yml:md5,62490c6d1f42c5d2eebeea9fcf78f619"
+                ]
+            }
+        ],
+        "timestamp": "2026-12-08T10:04:20.736959879",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.5"
+        }
+    },
+    "Stub test for snpdists": {
+        "content": [
+            {
+                "0": [
+                    "snp_dists_matrix.tsv:md5,d41d8cd98f00b204e9800998ecf8427e"
+                ],
+                "1": [
+                    "versions.yml:md5,62490c6d1f42c5d2eebeea9fcf78f619"
+                ],
+                "tsv": [
+                    "snp_dists_matrix.tsv:md5,d41d8cd98f00b204e9800998ecf8427e"
+                ],
+                "versions": [
+                    "versions.yml:md5,62490c6d1f42c5d2eebeea9fcf78f619"
+                ]
+            }
+        ],
+        "timestamp": "2026-12-08T10:04:25.803410309",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.5"
+        }
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "stub test for compare_io.nf": {
+        "content": [
+            {
+                "0": [
+                    "sample_exclusion_status.csv:md5,d41d8cd98f00b204e9800998ecf8427e"
+                ],
+                "excluded": [
+                    "sample_exclusion_status.csv:md5,d41d8cd98f00b204e9800998ecf8427e"
+                ]
+            }
+        ],
+        "timestamp": "2026-12-08T09:57:07.186269676",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.5"
+        }
+    },
+    "Should run without failures": {
+        "content": [
+            {
+                "0": [
+                    "sample_exclusion_status.csv:md5,88ca3f53be15a17f542b1badfce2aa6e"
+                ],
+                "excluded": [
+                    "sample_exclusion_status.csv:md5,88ca3f53be15a17f542b1badfce2aa6e"
+                ]
+            }
+        ],
+        "timestamp": "2026-12-08T09:57:46.452215665",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.5"
+        }
+    }
+}
