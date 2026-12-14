@@ -1,0 +1,29 @@
+nextflow_workflow {
+
+    name "Test Workflow ALIGNMENT_FREE"
+    script "subworkflows/local/alignment_free.nf"
+    workflow "ALIGNMENT_FREE"
+
+    test("Should run without failures") {
+
+        when {
+            params {
+                // define parameters here. Example:
+                // outdir = "tests/results"
+            }
+            workflow {
+                """
+                // define inputs of the workflow here. Example:
+                // input[0] = file("test-file.txt")
+                """
+            }
+        }
+
+        then {
+            assert workflow.success
+            assert snapshot(workflow.out).match()
+        }
+
+    }
+
+}
