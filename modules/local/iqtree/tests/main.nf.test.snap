@@ -6,12 +6,9 @@
             ],
             [
                 
-            ],
-            [
-                "versions.yml:md5,5f4d1ed4d15ccd3c9bd1b8cf1a71ff38"
             ]
         ],
-        "timestamp": "2026-12-14T15:38:43.46895437",
+        "timestamp": "2026-12-14T15:59:12.011984774",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "25.10.5"
@@ -20,16 +17,13 @@
     "Basic iq-tree test": {
         "content": [
             [
-                "cleaned_parsnp.snps.mblocks.treefile:md5,a417ca64bca46f0e80ce08e165097b41"
+                "cleaned_parsnp.snps.mblocks.treefile:md5,bc9a0623839039a15868427866760ab9"
             ],
             [
                 
-            ],
-            [
-                "versions.yml:md5,a321774cc399d38b685afbb4b17473a1"
             ]
         ],
-        "timestamp": "2026-12-14T15:38:38.405238837",
+        "timestamp": "2026-12-14T15:59:06.939301786",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "25.10.5"

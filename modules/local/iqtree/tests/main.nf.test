@@ -1,0 +1,64 @@
+nextflow_process {
+
+    name "Test Process IQTREE"
+    script "modules/local/iqtree/main.nf"
+    process "IQTREE"
+
+    tag "modules"
+    tag "module"
+
+
+    test("Basic iq-tree test") {
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+            process {
+                """
+                input[0] = file("${baseDir}" + "/modules/local/iqtree/tests/data/cleaned_parsnp.snps.mblocks")
+                input[1]  = "45"
+                """
+            }
+        }
+
+        then {
+            assertAll(
+                { assert process.success },
+                { assert snapshot(
+                    process.out.phylogeny,
+                    process.out.bootstrap
+                    ).match()
+                }
+            )
+        }
+    }
+
+    test("stub test for iqtree") {
+
+        options "-stub"
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+            process {
+                """
+                input[0] = file("${baseDir}" + "/modules/local/iqtree/tests/data/cleaned_parsnp.snps.mblocks")
+                input[1]  = "45"
+                """
+            }
+        }
+
+        then {
+            assertAll(
+                { assert process.success },
+                { assert snapshot(
+                    process.out.phylogeny,
+                    process.out.bootstrap
+                    ).match()
+                }
+            )
+        }
+    }
+}
