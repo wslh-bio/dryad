@@ -16,14 +16,13 @@
     },
     "Basic iq-tree test": {
         "content": [
-            [
-                "cleaned_parsnp.snps.mblocks.treefile:md5,bc9a0623839039a15868427866760ab9"
-            ],
+            true,
+            true,
             [
                 
             ]
         ],
-        "timestamp": "2026-12-14T15:59:06.939301786",
+        "timestamp": "2026-12-15T08:15:02.182846191",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "25.10.5"
