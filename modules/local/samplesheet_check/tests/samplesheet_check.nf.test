@@ -1,0 +1,55 @@
+nextflow_process {
+
+    name "Test Process SAMPLESHEET_CHECK"
+    script "modules/local/samplesheet_check/samplesheet_check.nf"
+    process "SAMPLESHEET_CHECK"
+
+    tag "module"
+    tag "modules"
+
+    test("Checking that output channels have appropriate amount of values") {
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+            process {
+                def data_dir = "${baseDir}/modules/local/samplesheet_check/tests/data"
+                """
+                input[0] = file("${data_dir}" + "/test.csv")
+                """
+            }
+        }
+
+        then {
+            assertAll(
+                { assert process.success                },
+                { assert snapshot(process.out).match()  }
+            )
+        }
+    }
+
+    test("stub test for samplesheet_check.nf") {
+
+        options "-stub"
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+            process {
+                def data_dir = "${baseDir}/modules/local/samplesheet_check/tests/data"
+                """
+                input[0] = file("${data_dir}" + "/test.csv")
+                """
+            }
+        }
+
+        then {
+            assertAll(
+                { assert process.success                },
+                { assert snapshot(process.out).match()  }
+            )
+        }
+    }
+}
