@@ -1,0 +1,48 @@
+{
+    "Checking that output channels have appropriate amount of values": {
+        "content": [
+            {
+                "0": [
+                    "samplesheet.valid.csv:md5,a5adb8baf2a1542d6469c4eec37eeccd"
+                ],
+                "1": [
+                    "versions.yml:md5,adc2d0d3c8cd6580c3c6e933944fe957"
+                ],
+                "csv": [
+                    "samplesheet.valid.csv:md5,a5adb8baf2a1542d6469c4eec37eeccd"
+                ],
+                "versions": [
+                    "versions.yml:md5,adc2d0d3c8cd6580c3c6e933944fe957"
+                ]
+            }
+        ],
+        "timestamp": "2026-12-15T08:37:49.903033075",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.5"
+        }
+    },
+    "stub test for samplesheet_check.nf": {
+        "content": [
+            {
+                "0": [
+                    "samplesheet.valid.csv:md5,11d7541a90d1612ec5ddfc938383b7f9"
+                ],
+                "1": [
+                    "versions.yml:md5,adc2d0d3c8cd6580c3c6e933944fe957"
+                ],
+                "csv": [
+                    "samplesheet.valid.csv:md5,11d7541a90d1612ec5ddfc938383b7f9"
+                ],
+                "versions": [
+                    "versions.yml:md5,adc2d0d3c8cd6580c3c6e933944fe957"
+                ]
+            }
+        ],
+        "timestamp": "2026-12-15T08:39:50.753893153",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "25.10.5"
+        }
+    }
+}
